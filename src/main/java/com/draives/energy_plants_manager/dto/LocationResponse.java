@@ -15,6 +15,13 @@ public class LocationResponse {
         this.longitude = Double.parseDouble(location.getLongitude());
     }
     
+    public LocationResponse(String state, String city, Double latitude, Double longitude) {
+        this.state = state;
+        this.city = city;
+        this.latitude = latitude;
+        this.longitude = longitude;
+    }
+    
     public String getState() { return state; }
     public void setState(String state) { this.state = state; }
     
