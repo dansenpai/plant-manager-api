@@ -1,8 +1,15 @@
 package com.draives.energy_plants_manager.dto;
 
+import jakarta.validation.constraints.NotBlank;
+
 public class Configuration {
+    @NotBlank(message = "Project typology é obrigatório")
     private String projectTypology;
+    
+    @NotBlank(message = "Project stage é obrigatório")
     private String projectStage;
+    
+    @NotBlank(message = "Connection type é obrigatório")
     private String connectionType;
     
     public Configuration() {}
